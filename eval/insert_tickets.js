@@ -1,6 +1,6 @@
 // Background script (app scope): insert the 50 evaluation tickets.
 // The async insert rule triages each one; correlation_id tags the row and is not sent to the model.
-var TABLE = 'TABLE_NAME';
+var TABLE = 'SCOPE_ai_ticket';
 var tickets = [
 [
 "EVAL-01",
@@ -253,6 +253,8 @@ var tickets = [
 "Quick question, is it normal that the narcotics count screen shows zero for every item at every store since this morning's update? Pharmacists can't complete the required counts or dispense Schedule II drugs."
 ]
 ];
+var chk = new GlideRecord(TABLE); chk.addQuery('correlation_id', 'STARTSWITH', 'EVAL-'); chk.query();
+if (chk.hasNext()) { gs.info('ABORT: evaluation tickets already exist'); } else {
 var n = 0;
 for (var i = 0; i < tickets.length; i++) {
     var gr = new GlideRecord(TABLE);
@@ -262,4 +264,5 @@ for (var i = 0; i < tickets.length; i++) {
     gr.setValue('description', tickets[i][2]);
     if (gr.insert()) n++;
 }
-gs.info('Inserted ' + n + ' evaluation tickets');
+gs.info('Inserted ' + n + ' evaluation tickets at ' + new GlideDateTime().getValue());
+}

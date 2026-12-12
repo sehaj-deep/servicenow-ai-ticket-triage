@@ -1,0 +1,37 @@
+{
+ "tickets": 50,
+ "errors": 0,
+ "category_acc": "44/50",
+ "priority_acc": "33/50",
+ "both_acc": "28/50",
+ "priority_within_1": "50/50",
+ "priority_too_high": 14,
+ "priority_too_low": 3,
+ "latency_median": 2.275,
+ "latency_min": 1.07,
+ "latency_max": 3.07,
+ "latency_p90": 2.7,
+ "urgent": 24,
+ "urgent_marked_routine": [],
+ "urgent_routine_skipped_review": [],
+ "sent_to_review": 32,
+ "low_conf_fired": [
+  "EVAL-08"
+ ],
+ "conf_min": 0.62,
+ "conf_max": 0.98,
+ "wrong": 22,
+ "wrong_reviewed": 17,
+ "wrong_not_reviewed": [
+  "EVAL-09",
+  "EVAL-18",
+  "EVAL-24",
+  "EVAL-32",
+  "EVAL-47"
+ ],
+ "tricky_cat": "11/14",
+ "tricky_pri": "8/14",
+ "plain_cat": "33/36",
+ "plain_pri": "25/36",
+ "approvals_created": 32
+}

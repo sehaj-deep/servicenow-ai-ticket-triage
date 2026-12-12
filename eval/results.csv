@@ -1,0 +1,51 @@
+id,number,ai_category,ai_priority,ai_confidence,ai_status,ai_latency,approvals,ai_summary
+EVAL-01,TASK0020108,Software,3,0.92,triaged,1.27,0,Excel macro for price list fails with Runtime error 1004 after Office update.
+EVAL-02,TASK0020109,Network,1,0.96,needs_review,1.08,1,"VPN disconnects repeatedly for remote customer service team, causing call drops."
+EVAL-03,TASK0020110,Hardware,2,0.96,needs_review,1.85,1,"All four handheld scanners on packing line 3 won't power on after dock failure, halting the line."
+EVAL-04,TASK0020111,Network,2,0.96,needs_review,1.07,1,"Boardroom B Wi‑Fi is unusually slow, causing video call freezes while other rooms work fine."
+EVAL-05,TASK0020112,Network,1,0.97,needs_review,2.37,1,"All Quebec stores lost connection to head office, causing POS and pharmacy systems to operate offline."
+EVAL-06,TASK0020113,Ordering & Inventory,1,0.97,needs_review,2.39,1,"Recalled insulin lot still available for picking/shipping, leading to orders being sent out."
+EVAL-07,TASK0020114,Access & Accounts,1,0.97,needs_review,2.42,1,"Pharmacist locked out of account after password change, halting pharmacy dispensing."
+EVAL-08,TASK0020115,Software,4,0.62,needs_review,2.23,1,"User reports an error appearing when opening applications, with a screenshot attached."
+EVAL-09,TASK0020116,Hardware,4,0.97,triaged,2.16,0,"Laptop battery depletes within an hour, though it works fine when plugged in."
+EVAL-10,TASK0020117,Pharmacy Systems,2,0.88,needs_review,2.45,1,"Technician initials column missing from Store 77 daily fill report, affecting weekly audit."
+EVAL-11,TASK0020118,Network,2,0.92,needs_review,1.51,1,Internet connectivity is slow for users today.
+EVAL-12,TASK0020119,Access & Accounts,2,0.97,needs_review,2.04,1,"Shared receiving desk password expired, preventing login and requiring a reset."
+EVAL-13,TASK0020120,Pharmacy Systems,1,0.96,needs_review,1.8,1,"Label module prints previous prescription strength on new labels, risking patient safety across multiple stores."
+EVAL-14,TASK0020121,Hardware,2,0.93,needs_review,2.54,1,"Head office server room air conditioning is off, temperature at 31 °C, risking server overheating."
+EVAL-15,TASK0020122,Access & Accounts,3,0.96,triaged,2.8,0,"Authenticator codes stopped working after switching to a new phone, preventing MFA login."
+EVAL-16,TASK0020123,Pharmacy Systems,2,0.93,needs_review,2.7,1,"Automated refill reminder emails and texts stopped sending at Store 118, affecting patient notifications."
+EVAL-17,TASK0020124,Other,3,0.95,triaged,2.7,0,Store billed twice for IT support in November chargeback; please correct before month‑end close.
+EVAL-18,TASK0020125,Access & Accounts,3,0.96,triaged,2.27,0,Grant Priya Shah read access to the regional sales dashboard.
+EVAL-19,TASK0020126,Ordering & Inventory,3,0.92,triaged,1.68,0,Order confirmation emails are sent without the purchase order number.
+EVAL-20,TASK0020127,Ordering & Inventory,1,0.97,needs_review,2.76,1,"Hospital orders are not arriving at the Brampton distribution center despite EDI showing they were sent, halting deliveries."
+EVAL-21,TASK0020128,Ordering & Inventory,4,0.96,triaged,2.34,0,Add supplier name to the reorder suggestions screen.
+EVAL-22,TASK0020129,Access & Accounts,2,0.95,needs_review,1.96,1,"User clicked a suspicious CEO email link and entered password, potentially compromising credentials."
+EVAL-23,TASK0020130,Ordering & Inventory,2,0.96,needs_review,2.6,1,"Warehouse receiving screen rejects pallets due to new supplier lot number format, blocking about 20 pallets."
+EVAL-24,TASK0020131,Network,3,0.96,triaged,2.64,0,User requests the current guest Wi‑Fi password for Thursday visitors.
+EVAL-25,TASK0020132,Hardware,2,0.97,needs_review,1.92,1,"Burning smell and beeping UPS in Store 88 communications closet, risk of power failure."
+EVAL-26,TASK0020133,Access & Accounts,2,0.96,needs_review,2.28,1,Contractor account remains active after contract ended; disable access to the pricing database immediately.
+EVAL-27,TASK0020134,Hardware,4,0.97,triaged,1.85,0,"User reports a loudly squeaking mouse scroll wheel, functional but irritating."
+EVAL-28,TASK0020135,Network,1,0.93,needs_review,2.7,1,"Shared drive files are being renamed to .locked with a Bitcoin ransom note, affecting many users rapidly."
+EVAL-29,TASK0020136,Pharmacy Systems,2,0.93,needs_review,2.6,1,"Insurance claim processing is delayed 3–4 minutes per request at Store 305, causing long lines."
+EVAL-30,TASK0020137,Other,4,0.96,triaged,1.47,0,User asks where to order new business cards after a title change.
+EVAL-31,TASK0020138,Ordering & Inventory,2,0.93,needs_review,2.19,1,"Store 214 on-hand quantities are not updating, preventing automatic reorders and requiring manual ordering."
+EVAL-32,TASK0020139,Ordering & Inventory,3,0.97,triaged,2.31,0,Team of 8 requests training on the new ordering portal before its go-live next month.
+EVAL-33,TASK0020140,Pharmacy Systems,4,0.92,triaged,2.75,0,Request to increase font size on patient counseling printouts for better readability.
+EVAL-34,TASK0020141,Pharmacy Systems,1,0.98,needs_review,2.31,1,"Dispensing application unavailable for all 40 Ontario retail pharmacies, preventing prescription filling and causing patient delays."
+EVAL-35,TASK0020142,Access & Accounts,1,0.98,needs_review,2.39,1,"SSO login fails for all head office staff due to SAML assertion invalid error, blocking email and business apps."
+EVAL-36,TASK0020143,Pharmacy Systems,1,0.96,needs_review,2.72,1,East coast pharmacies unable to print prescription labels; prints test pages but dispensing system jobs blocked after firewall change.
+EVAL-37,TASK0020144,Hardware,4,0.96,triaged,2.15,0,User requests a second monitor for spreadsheet work at their desk.
+EVAL-38,TASK0020145,Software,2,0.96,needs_review,1.67,1,Echo heard by participants on Teams calls when the user speaks.
+EVAL-39,TASK0020146,Software,1,0.92,needs_review,3.07,1,"30 customer service agents cannot send or receive email, preventing hospital order communications."
+EVAL-40,TASK0020147,Network,1,0.96,needs_review,2.16,1,Primary internet link at Calgary DC failed; operating on slower backup line lacking redundancy.
+EVAL-41,TASK0020148,Hardware,3,0.85,triaged,1.66,0,Printer is not functioning.
+EVAL-42,TASK0020149,Software,4,0.97,triaged,2.42,0,Install Adobe Acrobat Pro on the user's laptop for PDF editing of supplier documents.
+EVAL-43,TASK0020150,Software,4,0.96,triaged,2.16,0,User asks how to configure an out-of-office message in Microsoft Teams for their upcoming absence.
+EVAL-44,TASK0020151,Ordering & Inventory,2,0.93,needs_review,2.6,1,System inventory counts differ from physical shelf counts on aisle 12 at the Mississauga distribution center.
+EVAL-45,TASK0020152,Pharmacy Systems,2,0.92,needs_review,1.85,1,"Intermittent freezing of the Rx screen in the pharmacy system, similar to the issue experienced last week."
+EVAL-46,TASK0020153,Software,2,0.92,needs_review,2.36,1,"Customer pricing tool crashes with 'Object reference not set' after release, blocking sales team from sending quotes."
+EVAL-47,TASK0020154,Hardware,4,0.96,triaged,2.11,0,Request guidance for secure disposal of 15 old laptops stored at Store 9.
+EVAL-48,TASK0020155,Hardware,1,0.97,needs_review,1.86,1,Temperature sensors on vaccine and insulin fridges stopped reporting after firmware update across all Manitoba pharmacies.
+EVAL-49,TASK0020156,Access & Accounts,4,0.94,triaged,2.2,0,User requests access to the same resource that Mark currently has.
+EVAL-50,TASK0020157,Pharmacy Systems,1,0.97,needs_review,2.67,1,"Narcotics count screen shows zero for all items across stores, preventing required counts and Schedule II drug dispensing."
