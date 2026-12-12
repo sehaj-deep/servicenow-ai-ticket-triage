@@ -4,6 +4,8 @@ A small scoped ServiceNow app that triages IT support tickets with an LLM (Ollam
 
 Built on a personal ServiceNow developer instance.
 
+![A ticket after AI triage, with category, priority, confidence and summary filled in](screenshots/01-triaged-ticket-form.png)
+
 ## How it works
 
 1. A user creates an **AI Ticket** (custom table extending Task).
@@ -13,6 +15,8 @@ Built on a personal ServiceNow developer instance.
 5. Tickets with priority 1-2 or confidence below 0.7 are set to `needs_review`. A **Flow Designer** flow asks a human to approve the AI triage, then sets `approved` or `rejected`.
 6. A **before-update business rule** blocks approval if the AI category or summary is missing.
 7. An **onLoad client script** makes the AI fields read-only and shows a banner when review is needed or triage failed.
+
+![The AI triage review flow in Flow Designer](screenshots/03-approval-flow.png)
 
 ## Components
 
@@ -34,6 +38,8 @@ The API key lives in a private system property (`<scope>.ollama_api_key`) and is
 - Every field is checked against an allow-list or range before it touches the record.
 - Urgent or low-confidence results always go to a human.
 - Approval is refused if the AI output is incomplete.
+
+![The before-update rule blocking approval of a ticket with no AI summary](screenshots/05-guardrail-error.png)
 
 ## What broke while building it
 
@@ -88,6 +94,8 @@ The model never saw the rubric. The prompt only says "1 = many users or patient-
 | Low-confidence rule (below 0.7) fired | 1 / 50 (EVAL-08, "Error", 0.62) |
 | Wrong triages routed to review | 17 / 22 |
 
+![The first test tickets with the AI results and the seconds each call took](screenshots/06-eval-ticket-list-latency.png)
+
 Priority, key (rows) against AI (columns):
 
 | Key \ AI | P1 | P2 | P3 | P4 |
@@ -119,8 +127,10 @@ Running this test created 50 tickets and 32 approval requests on the instance. T
 
 ## Screenshots
 
-- `01-triaged-ticket-form.png`: a ticket after AI triage
-- `02-ticket-list-ai-columns.png`: the ticket list with the AI columns
-- `03-approval-flow.png`: the "AI triage review" flow
-- `04-my-approvals.png`: approvals waiting for review
-- `05-guardrail-error.png`: the before-update rule blocking an incomplete approval
+- [`01-triaged-ticket-form.png`](screenshots/01-triaged-ticket-form.png): a ticket after AI triage
+- [`02-ticket-list-ai-columns.png`](screenshots/02-ticket-list-ai-columns.png): the ticket list with the AI columns
+- [`03-approval-flow.png`](screenshots/03-approval-flow.png): the "AI triage review" flow
+- [`04-my-approvals.png`](screenshots/04-my-approvals.png): approvals waiting for review
+- [`05-guardrail-error.png`](screenshots/05-guardrail-error.png): the before-update rule blocking an incomplete approval
+- [`06-eval-ticket-list-latency.png`](screenshots/06-eval-ticket-list-latency.png): the test tickets with the AI Latency column (first 15 of 50)
+- [`07-eval-wrong-category.png`](screenshots/07-eval-wrong-category.png): a ticket the AI got wrong. The answer key files ransomware (EVAL-28) under Other, the AI chose Network. It still rated it P1, so it went to review. (The form's own Priority field is the standard Task field, not the AI's.)
