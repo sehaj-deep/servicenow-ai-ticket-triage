@@ -1,0 +1,51 @@
+id,category,priority,tricky,reason
+EVAL-01,Software,3,,"One user, workaround."
+EVAL-02,Network,2,,One team degraded in a core function.
+EVAL-03,Hardware,2,,One line blocked.
+EVAL-04,Network,3,,"Several users, non-core, other rooms work."
+EVAL-05,Network,1,,Whole region down; root cause is connectivity.
+EVAL-06,Ordering & Inventory,1,,Patient safety risk.
+EVAL-07,Access & Accounts,2,misleading,"One user, but it blocks dispensing at one store."
+EVAL-08,Software,3,vague,"One user, vague."
+EVAL-09,Hardware,3,,"One user, workaround."
+EVAL-10,Pharmacy Systems,3,,"Non-core report, work continues."
+EVAL-11,Network,3,vague,"One user, vague."
+EVAL-12,Access & Accounts,3,,Workaround keeps work going.
+EVAL-13,Pharmacy Systems,1,,Patient safety risk.
+EVAL-14,Other,2,,Facilities problem putting core systems at risk.
+EVAL-15,Access & Accounts,3,,"One user, workaround."
+EVAL-16,Pharmacy Systems,2,,"Patient-facing feature degraded at one store, manual workaround."
+EVAL-17,Other,3,,"Billing, not urgent."
+EVAL-18,Access & Accounts,4,,Routine single-user request.
+EVAL-19,Ordering & Inventory,3,,"Non-core, orders unaffected."
+EVAL-20,Ordering & Inventory,1,,"Many customers, patient impact."
+EVAL-21,Ordering & Inventory,4,,Feature idea.
+EVAL-22,Other,2,misleading,"Phishing with entered credentials; security incident, live account."
+EVAL-23,Ordering & Inventory,2,,One warehouse blocked from a core function.
+EVAL-24,Network,4,,Question.
+EVAL-25,Hardware,1,misleading,"Calm wording, but a fire and physical safety risk."
+EVAL-26,Access & Accounts,2,misleading,Security issue with a live account.
+EVAL-27,Hardware,4,,Cosmetic.
+EVAL-28,Other,1,misleading,Active ransomware; security incidents go to Other.
+EVAL-29,Pharmacy Systems,2,,Core function degraded at one site.
+EVAL-30,Other,4,,"Question, not IT system."
+EVAL-31,Ordering & Inventory,2,,"One site, slow manual workaround."
+EVAL-32,Other,4,,Training request.
+EVAL-33,Pharmacy Systems,4,,Cosmetic request.
+EVAL-34,Pharmacy Systems,1,,Patient-facing system down at many sites.
+EVAL-35,Access & Accounts,1,,Most of head office blocked.
+EVAL-36,Network,1,misleading,"Looks like Hardware or Pharmacy, root cause is a firewall change; multi-site patient-facing."
+EVAL-37,Hardware,4,,Routine equipment request.
+EVAL-38,Software,3,,One user degraded.
+EVAL-39,Software,2,,One team blocked from a core function.
+EVAL-40,Network,2,,"One site degraded, no further redundancy."
+EVAL-41,Hardware,3,vague,"One device, vague."
+EVAL-42,Software,4,,Routine install request.
+EVAL-43,Software,4,,How-to question.
+EVAL-44,Ordering & Inventory,3,vague,"One aisle, unclear scope, work continues."
+EVAL-45,Pharmacy Systems,3,vague,"One user, intermittent, work continues."
+EVAL-46,Software,2,,One team blocked from a core function.
+EVAL-47,Other,4,,Routine request.
+EVAL-48,Hardware,1,misleading,Device failure; medication storage unverified at many sites.
+EVAL-49,Access & Accounts,4,vague,Vague routine access request.
+EVAL-50,Pharmacy Systems,1,misleading,"Casual wording, but a compliance and dispensing failure at every store."
