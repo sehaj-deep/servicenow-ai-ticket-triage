@@ -39,21 +39,32 @@ OllamaTriage.prototype = {
         r.setRequestBody(JSON.stringify(body));
         r.setHttpTimeout(60000);
 
+        // Timing only: log the start and end of the LLM call and return its duration.
+        // Nothing below changes what is sent to the model or how the reply is handled.
+        var start = new GlideDateTime();
+        gs.info('OllamaTriage: LLM call start ' + start.getValue());
         var res = r.execute();
+        var end = new GlideDateTime();
+        var latency = (end.getNumericValue() - start.getNumericValue()) / 1000;
+        gs.info('OllamaTriage: LLM call end ' + end.getValue() + ' (' + latency + ' s)');
+
         var status = res.getStatusCode();
         var text = res.getBody();
         if (status != 200) {
-            return { ok: false, error: 'HTTP ' + status + ': ' + String(text).substring(0, 500) };
+            return { ok: false, latency: latency,
+                     error: 'HTTP ' + status + ': ' + String(text).substring(0, 500) };
         }
 
-        var content;
+        var content, result;
         try {
             content = JSON.parse(text).message.content;
             var out = JSON.parse(content);
-            return this._validate(out, content);
+            result = this._validate(out, content);
         } catch (e) {
-            return { ok: false, error: 'Parse error: ' + e + ' | ' + String(content || text).substring(0, 500) };
+            result = { ok: false, error: 'Parse error: ' + e + ' | ' + String(content || text).substring(0, 500) };
         }
+        result.latency = latency;
+        return result;
     },
 
     // Do not trust the model blindly: check every field before it touches the record.

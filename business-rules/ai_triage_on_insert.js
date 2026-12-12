@@ -9,6 +9,11 @@
         out = { ok: false, error: 'Exception: ' + e };
     }
 
+    // Seconds spent waiting on the LLM call (timing only, not used for routing).
+    if (out.latency != null) {
+        current.setValue('ai_latency', out.latency);
+    }
+
     if (!out.ok) {
         current.setValue('ai_status', 'error');
         current.setValue('ai_raw', (out.error || '') + ' ' + (out.raw || ''));
